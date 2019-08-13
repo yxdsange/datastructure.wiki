@@ -5,11 +5,13 @@
 ## 2.2.3单链表的操作
 ## 2.2.4双链表的操作
 ### 采用尾插法建立双链表
-`void createDListR(DLNode *&L,int a[],int n)
+void createDListR(DLNode *&L,int a[],int n)
   {
   DLNode *s,*r; 
   }
 
-`
+
+
 
 ## 2.2.5循环链表的操作
+
